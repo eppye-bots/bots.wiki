@@ -1,8 +1,8 @@
 1. **Intro**  
-  1. [[Home]]  
-  1. [[Home2]]
-  1. [[Test|Home2]]
-  1. [[Home2|Test]]
+  * [[Home]]  
+  * [[Home2]]
+  * [[Test|Home2]]
+  * [[Home2|Test]]
 1. **Intro**  
   1. [Home](Home)  
   1. [Test](Home2)
